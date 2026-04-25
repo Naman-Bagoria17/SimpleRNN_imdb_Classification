@@ -1,0 +1,53 @@
+---What is RNN---
+RNN or Recurrent neural network is a type of neural network which is used to process sequential data. Unlike feed forward neural networks, RNNs have a memory of past inputs which allows them to capture temporal dependencies in the data. RNNs are widely used in natural language processing, speech recognition, and time series analysis.
+
+---Why use RNN for text classification---
+Text is a sequential data where the meaning of a word depends on the words that come before it. RNNs are well suited for processing sequential data because they have a memory of past inputs which allows them to capture temporal dependencies in the data. In text classification, RNNs can learn the contextual meaning of words and use it to classify the text.
+
+---How does RNN work for text classification---
+In text classification, RNNs process the text word by word and maintain a hidden state which captures the context of the text. The hidden state is updated at each time step with the current word. After processing all the words in the text, the final hidden state is used to classify the text.
+
+---What is the structure of RNN---
+An RNN has a hidden state that is updated at each time step with the current input. The hidden state is a vector of numbers that captures the context of the text. The hidden state is updated using the following formula:
+
+h_t = tanh(W_hh * h_{t-1} + W_xh * x_t + b_h)
+
+where:
+h_t is the hidden state at time step t
+h_{t-1} is the hidden state at time step t-1
+x_t is the input at time step t
+W_hh is the weight matrix for the hidden state
+W_xh is the weight matrix for the input
+b_h is the bias vector
+tanh is the activation function
+
+---What is the basic RNN architecture for text classification---
+The basic RNN architecture for text classification is as follows:
+
+Embedding Layer: The text is first converted into a sequence of word embeddings. Each word is represented as a vector of numbers that captures its meaning.
+
+RNN Layer: The sequence of word embeddings is then fed into the RNN layer. The RNN layer processes the word embeddings one by one and maintains a hidden state that captures the context of the text.
+
+Output Layer: The final hidden state from the RNN layer is then fed into the output layer. The output layer is a fully connected layer that produces the final output, which is a probability distribution over the different classes.
+
+---What is the flow of RNN for text classification---
+The flow of RNN for text classification is as follows:
+
+Text Preprocessing: The text is first cleaned and tokenized. The tokens are then converted into word embeddings.
+
+Input Sequence: The sequence of word embeddings is then fed into the RNN layer.
+
+Hidden State Update: The hidden state is updated at each time step with the current word embedding.
+
+Final Hidden State: The final hidden state is obtained after processing all the words in the text.
+
+Classification: The final hidden state is then fed into the output layer to produce the final output.
+
+-------what is Feature representation-------
+Feature representation is the process of converting raw data into a numerical format that can be processed by machine learning algorithms. It involves selecting and transforming the most relevant features from the data to improve model performance.
+
+---What is the role of word embeddings in RNN for text classification---
+Word embeddings are dense vector representations of words that capture their semantic meaning. In RNNs for text classification, word embeddings are used to represent words as vectors of numbers that can be processed by the neural network. Word embeddings are learned from large text corpora and capture the contextual meaning of words. Words with similar meanings have similar word embeddings.
+
+---What is the embedding matrix---
+The embedding matrix is a matrix of shape (vocabulary_size, embedding_dim) that stores the word embeddings. Each row of the matrix is a word embedding vector, and each column is a dimension of the word embedding vector. The embedding matrix is initialized with random values and is learned during the training process.
